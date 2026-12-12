@@ -1,0 +1,169 @@
+{
+    "format": "autoclicker",
+    "version": 2,
+    "groups": [
+        {
+            "name": "Repeater",
+            "trigger": "loop",
+            "enabled": true,
+            "repeat": -1,
+            "interval": 60000,
+            "actions": [
+                {
+                    "action": "click",
+                    "params": [
+                        1116,
+                        27
+                    ]
+                },
+                {
+                    "action": "click",
+                    "params": [
+                        1116,
+                        27
+                    ]
+                },
+                {
+                    "action": "wait",
+                    "params": [
+                        1000
+                    ]
+                },
+                {
+                    "action": "press",
+                    "params": [
+                        "a",
+                        500
+                    ]
+                },
+                {
+                    "action": "wait",
+                    "params": [
+                        500
+                    ]
+                },
+                {
+                    "action": "press",
+                    "params": [
+                        "d",
+                        500
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "game_opened",
+            "trigger": "image",
+            "enabled": true,
+            "repeat": -1,
+            "interval": 10000,
+            "actions": [
+                {
+                    "action": "wait",
+                    "params": [
+                        500
+                    ]
+                },
+                {
+                    "action": "click",
+                    "params": [
+                        948,
+                        305
+                    ]
+                }
+            ],
+            "threshold": 0.85,
+            "detect_source": "D:/Alanwu/Archives/Programming/Github/AutoClicker/assets/images/detect_sources/select_saved.png"
+        },
+        {
+            "name": "selected_saved",
+            "trigger": "image",
+            "enabled": true,
+            "repeat": -1,
+            "interval": 4000,
+            "actions": [
+                {
+                    "action": "wait",
+                    "params": [
+                        500
+                    ]
+                },
+                {
+                    "action": "click",
+                    "params": [
+                        946,
+                        368
+                    ]
+                }
+            ],
+            "threshold": 0.85,
+            "detect_source": "D:/Alanwu/Archives/Programming/Github/AutoClicker/assets/images/detect_sources/load.png"
+        },
+        {
+            "name": "can_deploy",
+            "trigger": "image",
+            "enabled": true,
+            "repeat": -1,
+            "interval": 2000,
+            "actions": [
+                {
+                    "action": "wait",
+                    "params": [
+                        500
+                    ]
+                },
+                {
+                    "action": "click",
+                    "params": [
+                        947,
+                        1128
+                    ]
+                }
+            ],
+            "threshold": 0.85,
+            "detect_source": "D:/Alanwu/Archives/Programming/Github/AutoClicker/assets/images/detect_sources/can_deploy.png"
+        },
+        {
+            "name": "cant_deploy",
+            "trigger": "image",
+            "enabled": true,
+            "repeat": -1,
+            "interval": 1500,
+            "actions": [
+                {
+                    "action": "wait",
+                    "params": [
+                        500
+                    ]
+                },
+                {
+                    "action": "click",
+                    "params": [
+                        1217,
+                        1123
+                    ]
+                }
+            ],
+            "threshold": 0.85,
+            "detect_source": "D:/Alanwu/Archives/Programming/Github/AutoClicker/assets/images/detect_sources/cant_used.png"
+        },
+        {
+            "name": "lostconnect",
+            "trigger": "image",
+            "enabled": true,
+            "repeat": -1,
+            "interval": 20000,
+            "actions": [
+                {
+                    "action": "click",
+                    "params": [
+                        1067,
+                        705
+                    ]
+                }
+            ],
+            "threshold": 0.85,
+            "detect_source": "D:/Alanwu/Archives/Programming/Github/AutoClicker/assets/images/detect_sources/lostconnect.png"
+        }
+    ]
+}

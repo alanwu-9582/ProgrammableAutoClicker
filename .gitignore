@@ -1,0 +1,14 @@
+/target/
+
+# runtime data
+logs/
+config.json
+assets/tmp_script.atc
+assets/images/captures/
+*.atc.bak
+
+# output of the "Save screenshot" block
+screenshots/
+
+# unpacked .zip script bundles
+imports/
